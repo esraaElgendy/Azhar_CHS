@@ -1,4 +1,4 @@
-{
+﻿{
   "appTitle": "بوابة الطالب",
   "facultyName": "كلية الهندسة",
   "studentPortal": "بوابة الطالب",
@@ -64,5 +64,14 @@
   "selectImage": "اختر صورة",
   "fullName": "الاسم الكامل",
   "personalInfo": "المعلومات الشخصية",
-  "settings": "الإعدادات"
+  "settings": "الإعدادات",
+  "fees": "المصروفات",
+  "grades": "الدرجات",
+  "contactAcademicAdvisor": "تواصل مع المرشد الأكاديمي",
+  "advisorGreeting": "أقدر أساعدك إزاي؟",
+  "advisorMessageHint": "اكتب رسالتك...",
+  "advisorTyping": "المرشد الأكاديمي يكتب...",
+  "advisorThanksMessage": "شكرًا لتواصلك معنا، سيقوم المرشد الأكاديمي بالتواصل معك قريبًا."
 }
+
+

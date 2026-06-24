@@ -1,4 +1,4 @@
-{
+﻿{
   "appTitle": "Student Portal",
   "facultyName": "Faculty of Engineering",
   "studentPortal": "Student Portal",
@@ -73,5 +73,13 @@
   "selectImage": "Select Image",
   "fullName": "Full Name",
   "personalInfo": "Personal Information",
-  "settings": "Settings"
+  "settings": "Settings",
+  "fees": "Fees",
+  "grades": "Grades",
+  "contactAcademicAdvisor": "Contact Academic Advisor",
+  "advisorGreeting": "How can I help you?",
+  "advisorMessageHint": "Write your message...",
+  "advisorTyping": "Academic advisor is typing...",
+  "advisorThanksMessage": "Thank you for contacting us. The academic advisor will contact you soon."
 }
+

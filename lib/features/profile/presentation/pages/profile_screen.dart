@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'dart:io';
 import 'package:google_fonts/google_fonts.dart';
@@ -12,6 +12,7 @@ import '../../../../core/utils/media_picker_helper.dart';
 import '../../../../core/utils/profile_image_storage.dart';
 import '../../../../l10n/app_localizations.dart';
 import '../../../auth/presentation/pages/login_screen.dart';
+import 'academic_advisor_chat_screen.dart';
 import 'edit_profile_screen.dart';
 
 class ProfileScreen extends StatefulWidget {
@@ -172,6 +173,15 @@ class _ProfileScreenState extends State<ProfileScreen> {
                             ),
                           )
                         ),
+                        _buildActionTile(
+                          l10n.contactAcademicAdvisor,
+                          null,
+                          Icons.chat_bubble_outline_rounded,
+                          onTap: () => Navigator.push(
+                            context,
+                            MaterialPageRoute(builder: (_) => const AcademicAdvisorChatScreen()),
+                          ),
+                        ),
                         _buildActionTile(l10n.logout, null, Icons.logout_rounded, isDestructive: true, onTap: () => _showLogoutDialog(context, l10n)),
                         const SizedBox(height: 30),
                       ],
@@ -294,8 +304,21 @@ class _ProfileScreenState extends State<ProfileScreen> {
         ),
         child: Icon(icon, color: isDestructive ? AppColors.error : AppColors.primary, size: 22),
       ),
-      title: Text(label, style: GoogleFonts.cairo(fontSize: 16, fontWeight: FontWeight.bold, color: isDestructive ? AppColors.error : null)),
-      trailing: trailing ?? (value != null ? Text(value, style: GoogleFonts.cairo(color: AppColors.textGrey)) : const Icon(Icons.arrow_forward_ios_rounded, size: 14)),
+      title: Text(
+        label,
+        maxLines: 2,
+        overflow: TextOverflow.ellipsis,
+        softWrap: true,
+        style: GoogleFonts.cairo(
+          fontSize: 16,
+          fontWeight: FontWeight.bold,
+          color: isDestructive ? AppColors.error : null,
+        ),
+      ),
+      trailing: trailing ??
+          (value != null
+              ? Text(value, style: GoogleFonts.cairo(color: AppColors.textGrey))
+              : const Icon(Icons.arrow_forward_ios_rounded, size: 14)),
     );
   }
 
@@ -350,3 +373,6 @@ class _ProfileScreenState extends State<ProfileScreen> {
     );
   }
 }
+
+
+

@@ -201,4 +201,26 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get settings => 'الإعدادات';
+
+  @override
+  String get fees => 'المصروفات';
+
+  @override
+  String get grades => 'الدرجات';
+
+  @override
+  String get contactAcademicAdvisor => 'تواصل مع المرشد الأكاديمي';
+
+  @override
+  String get advisorGreeting => 'أقدر أساعدك إزاي؟';
+
+  @override
+  String get advisorMessageHint => 'اكتب رسالتك...';
+
+  @override
+  String get advisorTyping => 'المرشد الأكاديمي يكتب...';
+
+  @override
+  String get advisorThanksMessage =>
+      'شكرًا لتواصلك معنا، سيقوم المرشد الأكاديمي بالتواصل معك قريبًا.';
 }

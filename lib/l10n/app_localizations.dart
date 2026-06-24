@@ -481,6 +481,48 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Settings'**
   String get settings;
+
+  /// No description provided for @fees.
+  ///
+  /// In en, this message translates to:
+  /// **'Fees'**
+  String get fees;
+
+  /// No description provided for @grades.
+  ///
+  /// In en, this message translates to:
+  /// **'Grades'**
+  String get grades;
+
+  /// No description provided for @contactAcademicAdvisor.
+  ///
+  /// In en, this message translates to:
+  /// **'Contact Academic Advisor'**
+  String get contactAcademicAdvisor;
+
+  /// No description provided for @advisorGreeting.
+  ///
+  /// In en, this message translates to:
+  /// **'How can I help you?'**
+  String get advisorGreeting;
+
+  /// No description provided for @advisorMessageHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Write your message...'**
+  String get advisorMessageHint;
+
+  /// No description provided for @advisorTyping.
+  ///
+  /// In en, this message translates to:
+  /// **'Academic advisor is typing...'**
+  String get advisorTyping;
+
+  /// No description provided for @advisorThanksMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Thank you for contacting us. The academic advisor will contact you soon.'**
+  String get advisorThanksMessage;
 }
 
 class _AppLocalizationsDelegate

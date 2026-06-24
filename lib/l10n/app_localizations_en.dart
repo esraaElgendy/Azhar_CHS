@@ -201,4 +201,26 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get settings => 'Settings';
+
+  @override
+  String get fees => 'Fees';
+
+  @override
+  String get grades => 'Grades';
+
+  @override
+  String get contactAcademicAdvisor => 'Contact Academic Advisor';
+
+  @override
+  String get advisorGreeting => 'How can I help you?';
+
+  @override
+  String get advisorMessageHint => 'Write your message...';
+
+  @override
+  String get advisorTyping => 'Academic advisor is typing...';
+
+  @override
+  String get advisorThanksMessage =>
+      'Thank you for contacting us. The academic advisor will contact you soon.';
 }
